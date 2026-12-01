@@ -16,8 +16,11 @@ public class Veiculos {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int idVeiculo;
-    private int idCliente;
+   @NotNull
+    private Integer idCliente;
+    @NotNull
     private String modelo;
+    @NotBlank
     private String placa;
 
 }
