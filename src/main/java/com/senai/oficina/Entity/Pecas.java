@@ -19,7 +19,9 @@ public class Pecas {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int idPeca;
+    @NotNull
     private String nomePeca;
+    @NotNull
     private String preco;
 
 }
