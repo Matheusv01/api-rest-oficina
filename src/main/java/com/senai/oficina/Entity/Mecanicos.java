@@ -20,8 +20,12 @@ public class Mecanicos {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int idMecanico;
+   @NotBlank
     private String nomeMecanico;
+    @NotBlank
     private String numeroMecanico;
+    @CPF
     private String cpfMecanico;
+    @NotNull
     private String enderecoMecanico;
 }
