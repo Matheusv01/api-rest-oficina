@@ -20,8 +20,16 @@ public class Clientes {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
 
     private int idCliente;
+    
+    @NotNull
     private String nomeCLiente;
+
+    @NotBlank
     private String numeroCliente;
+
+    @CPF
     private String cpfCliente;
+
+    @NotNull
     private String enderecoCliente;
 }
