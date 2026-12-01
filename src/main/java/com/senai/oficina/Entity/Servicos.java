@@ -16,10 +16,14 @@ public class Servicos {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int idServico;
-
+    @NotNull
     private int idMecanico;
+    @NotNull
     private int idVeiculo;
+    @NotNull
     private int idPeca;
-    private int preco;
+    @NotBlank
+    private Integer preco;
+    @NotNull
     private String descricao;
 }
